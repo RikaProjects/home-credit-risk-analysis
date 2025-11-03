@@ -18,14 +18,13 @@ Membangun model prediktif yang mampu mengidentifikasi calon peminjam berisiko ti
 
 ## 📎 File dalam Repo
 - `PBI_Home_Credit_Indonesia.ipynb` → notebook utama
-- `PPT_HomeCredit_RikaRostikaAfipah_623230019.pptx` → presentasi
-- `requirements.txt` → dependensi
+- `PPT_HomeCredit_RikaRostikaAfipah_623230019.pptx` → presentaso
 
 ## 🔗 Link Terkait
-- **Dataset:** Home Credit Default Risk (Kaggle)
-- **Presentasi:** [PPT_HomeCredit_RikaRostikaAfipah_623230019.pptx](./PPT_HomeCredit_RikaRostikaAfipah_623230019.pptx)
+- **Dataset:** Home Credit Default Risk 
+- **Presentasi:** [PPT_HomeCredit_RikaRostikaAfipah_623230019.pptx]([./PPT_HomeCredit_RikaRostikaAfipah_623230019.pptx](https://www.canva.com/design/DAG3phSHinM/EmtfaL6A_7FF15ApvTCsQA/edit?utm_content=DAG3phSHinM&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton))
 
 ---
 
-🧠 *Created by:* **Rika Rostika Afipah (623230019)**  
+🧠 *Created by:* **Rika Rostika Afipah**  
 📅 *November 2025*
