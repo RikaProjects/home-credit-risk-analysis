@@ -22,7 +22,7 @@ Membangun model prediktif yang mampu mengidentifikasi calon peminjam berisiko ti
 
 ## 🔗 Link Terkait
 - **Dataset:** Home Credit Default Risk 
-- **Presentasi:** [PPT_HomeCredit_RikaRostikaAfipah_623230019.pptx]([./PPT_HomeCredit_RikaRostikaAfipah_623230019.pptx](https://www.canva.com/design/DAG3phSHinM/EmtfaL6A_7FF15ApvTCsQA/edit?utm_content=DAG3phSHinM&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton))
+- **Presentasi:** [PPT_HomeCredit_RikaRostikaAfipah_623230019.pptx](https://www.canva.com/design/DAG3phSHinM/EmtfaL6A_7FF15ApvTCsQA/edit?utm_content=DAG3phSHinM&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 
 ---
 
